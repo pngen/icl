@@ -21,3 +21,9 @@ pub mod core {
     pub mod proofs;
     pub mod types;
 }
+
+#[allow(unsafe_code)] // the OS random call in the vendored protocol file
+mod agios_wire;
+mod agios_wire_json;
+pub mod interface;
+mod wire_impls;
